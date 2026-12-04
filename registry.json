@@ -901,6 +901,1067 @@
      "chart-5": "hsl(340 75% 55%)"
     }
    }
+  },
+  {
+   "name": "magicui-magic-card",
+   "type": "registry:ui",
+   "title": "Magic Card (Magic UI)",
+   "description": "A spotlight effect that follows your mouse cursor and highlights borders on hover. From Magic UI, MIT.",
+   "dependencies": [
+    "motion"
+   ],
+   "registryDependencies": [
+    "https://hiringsai.com/r/utils.json"
+   ],
+   "files": [
+    {
+     "path": "registry/ui/magicui-magic-card.tsx",
+     "type": "registry:ui"
+    }
+   ]
+  },
+  {
+   "name": "magicui-line-shadow-text",
+   "type": "registry:ui",
+   "title": "Line Shadow Text (Magic UI)",
+   "description": "A text component with a moving line shadow. From Magic UI, MIT.",
+   "dependencies": [
+    "motion"
+   ],
+   "registryDependencies": [
+    "https://hiringsai.com/r/utils.json"
+   ],
+   "files": [
+    {
+     "path": "registry/ui/magicui-line-shadow-text.tsx",
+     "type": "registry:ui"
+    }
+   ],
+   "css": {
+    "@keyframes line-shadow": {
+     "0%": {
+      "background-position": "0 0"
+     },
+     "100%": {
+      "background-position": "100% -100%"
+     }
+    }
+   },
+   "cssVars": {
+    "theme": {
+     "animate-line-shadow": "line-shadow 15s linear infinite"
+    }
+   }
+  },
+  {
+   "name": "magicui-aurora-text",
+   "type": "registry:ui",
+   "title": "Aurora Text (Magic UI)",
+   "description": "A beautiful aurora text effect From Magic UI, MIT.",
+   "dependencies": [],
+   "registryDependencies": [
+    "https://hiringsai.com/r/utils.json"
+   ],
+   "files": [
+    {
+     "path": "registry/ui/magicui-aurora-text.tsx",
+     "type": "registry:ui"
+    }
+   ],
+   "css": {
+    "@keyframes aurora": {
+     "0%": {
+      "background-position": "0% 50%",
+      "transform": "rotate(-5deg) scale(0.9)"
+     },
+     "25%": {
+      "background-position": "50% 100%",
+      "transform": "rotate(5deg) scale(1.1)"
+     },
+     "50%": {
+      "background-position": "100% 50%",
+      "transform": "rotate(-3deg) scale(0.95)"
+     },
+     "75%": {
+      "background-position": "50% 0%",
+      "transform": "rotate(3deg) scale(1.05)"
+     },
+     "100%": {
+      "background-position": "0% 50%",
+      "transform": "rotate(-5deg) scale(0.9)"
+     }
+    }
+   },
+   "cssVars": {
+    "theme": {
+     "animate-aurora": "aurora 8s ease-in-out infinite alternate"
+    }
+   }
+  },
+  {
+   "name": "magicui-meteors",
+   "type": "registry:ui",
+   "title": "Meteors (Magic UI)",
+   "description": "A meteor shower effect. From Magic UI, MIT.",
+   "dependencies": [],
+   "registryDependencies": [
+    "https://hiringsai.com/r/utils.json"
+   ],
+   "files": [
+    {
+     "path": "registry/ui/magicui-meteors.tsx",
+     "type": "registry:ui"
+    }
+   ],
+   "css": {
+    "@keyframes meteor": {
+     "0%": {
+      "transform": "rotate(var(--angle)) translateX(0)",
+      "opacity": "1"
+     },
+     "70%": {
+      "opacity": "1"
+     },
+     "100%": {
+      "transform": "rotate(var(--angle)) translateX(-500px)",
+      "opacity": "0"
+     }
+    }
+   },
+   "cssVars": {
+    "theme": {
+     "animate-meteor": "meteor 5s linear infinite"
+    }
+   }
+  },
+  {
+   "name": "magicui-grid-pattern",
+   "type": "registry:ui",
+   "title": "Grid Pattern (Magic UI)",
+   "description": "A background grid pattern made with SVGs, fully customizable using Tailwind CSS. From Magic UI, MIT.",
+   "dependencies": [],
+   "registryDependencies": [
+    "https://hiringsai.com/r/utils.json"
+   ],
+   "files": [
+    {
+     "path": "registry/ui/magicui-grid-pattern.tsx",
+     "type": "registry:ui"
+    }
+   ]
+  },
+  {
+   "name": "magicui-dot-pattern",
+   "type": "registry:ui",
+   "title": "Dot Pattern (Magic UI)",
+   "description": "A background dot pattern made with SVGs, fully customizable using Tailwind CSS. From Magic UI, MIT.",
+   "dependencies": [],
+   "registryDependencies": [
+    "https://hiringsai.com/r/utils.json"
+   ],
+   "files": [
+    {
+     "path": "registry/ui/magicui-dot-pattern.tsx",
+     "type": "registry:ui"
+    }
+   ]
+  },
+  {
+   "name": "magicui-marquee",
+   "type": "registry:ui",
+   "title": "Marquee (Magic UI)",
+   "description": "An infinite scrolling component that can be used to display text, images, or videos. From Magic UI, MIT.",
+   "dependencies": [],
+   "registryDependencies": [
+    "https://hiringsai.com/r/utils.json"
+   ],
+   "files": [
+    {
+     "path": "registry/ui/magicui-marquee.tsx",
+     "type": "registry:ui"
+    }
+   ],
+   "css": {
+    "@keyframes marquee": {
+     "from": {
+      "transform": "translateX(0)"
+     },
+     "to": {
+      "transform": "translateX(calc(-100% - var(--gap)))"
+     }
+    },
+    "@keyframes marquee-vertical": {
+     "from": {
+      "transform": "translateY(0)"
+     },
+     "to": {
+      "transform": "translateY(calc(-100% - var(--gap)))"
+     }
+    }
+   },
+   "cssVars": {
+    "theme": {
+     "animate-marquee": "marquee var(--duration) infinite linear",
+     "animate-marquee-vertical": "marquee-vertical var(--duration) linear infinite"
+    }
+   }
+  },
+  {
+   "name": "magicui-shimmer-button",
+   "type": "registry:ui",
+   "title": "Shimmer Button (Magic UI)",
+   "description": "A button with a shimmering light which travels around the perimeter. From Magic UI, MIT.",
+   "dependencies": [],
+   "registryDependencies": [
+    "https://hiringsai.com/r/utils.json"
+   ],
+   "files": [
+    {
+     "path": "registry/ui/magicui-shimmer-button.tsx",
+     "type": "registry:ui"
+    }
+   ],
+   "css": {
+    "@keyframes shimmer-slide": {
+     "to": {
+      "transform": "translate(calc(100cqw - 100%), 0)"
+     }
+    },
+    "@keyframes spin-around": {
+     "0%": {
+      "transform": "translateZ(0) rotate(0)"
+     },
+     "15%, 35%": {
+      "transform": "translateZ(0) rotate(90deg)"
+     },
+     "65%, 85%": {
+      "transform": "translateZ(0) rotate(270deg)"
+     },
+     "100%": {
+      "transform": "translateZ(0) rotate(360deg)"
+     }
+    }
+   },
+   "cssVars": {
+    "theme": {
+     "animate-shimmer-slide": "shimmer-slide var(--speed) ease-in-out infinite alternate",
+     "animate-spin-around": "spin-around calc(var(--speed) * 2) infinite linear"
+    }
+   }
+  },
+  {
+   "name": "magicui-number-ticker",
+   "type": "registry:ui",
+   "title": "Number Ticker (Magic UI)",
+   "description": "Animate numbers to count up or down to a target number From Magic UI, MIT.",
+   "dependencies": [
+    "motion"
+   ],
+   "registryDependencies": [
+    "https://hiringsai.com/r/utils.json"
+   ],
+   "files": [
+    {
+     "path": "registry/ui/magicui-number-ticker.tsx",
+     "type": "registry:ui"
+    }
+   ]
+  },
+  {
+   "name": "magicui-ripple",
+   "type": "registry:ui",
+   "title": "Ripple (Magic UI)",
+   "description": "An animated ripple effect typically used behind elements to emphasize them. From Magic UI, MIT.",
+   "dependencies": [],
+   "registryDependencies": [
+    "https://hiringsai.com/r/utils.json"
+   ],
+   "files": [
+    {
+     "path": "registry/ui/magicui-ripple.tsx",
+     "type": "registry:ui"
+    }
+   ],
+   "css": {
+    "@keyframes ripple": {
+     "0%, 100%": {
+      "transform": "translate(-50%, -50%) scale(1)"
+     },
+     "50%": {
+      "transform": "translate(-50%, -50%) scale(0.9)"
+     }
+    }
+   },
+   "cssVars": {
+    "theme": {
+     "animate-ripple": "ripple var(--duration,2s) ease calc(var(--i, 0)*.2s) infinite"
+    }
+   }
+  },
+  {
+   "name": "magicui-retro-grid",
+   "type": "registry:ui",
+   "title": "Retro Grid (Magic UI)",
+   "description": "An animated scrolling retro grid effect From Magic UI, MIT.",
+   "dependencies": [],
+   "registryDependencies": [
+    "https://hiringsai.com/r/utils.json"
+   ],
+   "files": [
+    {
+     "path": "registry/ui/magicui-retro-grid.tsx",
+     "type": "registry:ui"
+    }
+   ]
+  },
+  {
+   "name": "magicui-animated-shiny-text",
+   "type": "registry:ui",
+   "title": "Animated Shiny Text (Magic UI)",
+   "description": "A light glare effect which pans across text making it appear as if it is shimmering. From Magic UI, MIT.",
+   "dependencies": [],
+   "registryDependencies": [
+    "https://hiringsai.com/r/utils.json"
+   ],
+   "files": [
+    {
+     "path": "registry/ui/magicui-animated-shiny-text.tsx",
+     "type": "registry:ui"
+    }
+   ],
+   "css": {
+    "@keyframes shiny-text": {
+     "0%, 90%, 100%": {
+      "background-position": "calc(-100% - var(--shiny-width)) 0"
+     },
+     "30%, 60%": {
+      "background-position": "calc(100% + var(--shiny-width)) 0"
+     }
+    }
+   },
+   "cssVars": {
+    "theme": {
+     "animate-shiny-text": "shiny-text 8s infinite"
+    }
+   }
+  },
+  {
+   "name": "magicui-border-beam",
+   "type": "registry:ui",
+   "title": "Border Beam (Magic UI)",
+   "description": "An animated beam of light which travels along the border of its container. From Magic UI, MIT.",
+   "dependencies": [
+    "motion"
+   ],
+   "registryDependencies": [
+    "https://hiringsai.com/r/utils.json"
+   ],
+   "files": [
+    {
+     "path": "registry/ui/magicui-border-beam.tsx",
+     "type": "registry:ui"
+    }
+   ]
+  },
+  {
+   "name": "magicui-hyper-text",
+   "type": "registry:ui",
+   "title": "Hyper Text (Magic UI)",
+   "description": "A text animation that scrambles letters before revealing the final text. From Magic UI, MIT.",
+   "dependencies": [
+    "motion"
+   ],
+   "registryDependencies": [
+    "https://hiringsai.com/r/utils.json"
+   ],
+   "files": [
+    {
+     "path": "registry/ui/magicui-hyper-text.tsx",
+     "type": "registry:ui"
+    }
+   ]
+  },
+  {
+   "name": "magicui-animated-gradient-text",
+   "type": "registry:ui",
+   "title": "Animated Gradient Text (Magic UI)",
+   "description": "An animated gradient background which transitions between colors for text. From Magic UI, MIT.",
+   "dependencies": [],
+   "registryDependencies": [
+    "https://hiringsai.com/r/utils.json"
+   ],
+   "files": [
+    {
+     "path": "registry/ui/magicui-animated-gradient-text.tsx",
+     "type": "registry:ui"
+    }
+   ],
+   "css": {
+    "@keyframes gradient": {
+     "to": {
+      "background-position": "var(--bg-size, 300%) 0"
+     }
+    }
+   },
+   "cssVars": {
+    "theme": {
+     "animate-gradient": "gradient 8s linear infinite"
+    }
+   }
+  },
+  {
+   "name": "magicui-orbiting-circles",
+   "type": "registry:ui",
+   "title": "Orbiting Circles (Magic UI)",
+   "description": "A collection of circles which move in orbit along a circular path From Magic UI, MIT.",
+   "dependencies": [],
+   "registryDependencies": [
+    "https://hiringsai.com/r/utils.json"
+   ],
+   "files": [
+    {
+     "path": "registry/ui/magicui-orbiting-circles.tsx",
+     "type": "registry:ui"
+    }
+   ],
+   "css": {
+    "@keyframes orbit": {
+     "0%": {
+      "transform": "rotate(calc(var(--angle) * 1deg)) translateY(calc(var(--radius) * 1px)) rotate(calc(var(--angle) * -1deg))"
+     },
+     "100%": {
+      "transform": "rotate(calc(var(--angle) * 1deg + 360deg)) translateY(calc(var(--radius) * 1px)) rotate(calc((var(--angle) * -1deg) - 360deg))"
+     }
+    }
+   },
+   "cssVars": {
+    "theme": {
+     "animate-orbit": "orbit calc(var(--duration)*1s) linear infinite"
+    }
+   }
+  },
+  {
+   "name": "magicui-word-rotate",
+   "type": "registry:ui",
+   "title": "Word Rotate (Magic UI)",
+   "description": "A vertical rotation of words From Magic UI, MIT.",
+   "dependencies": [
+    "motion"
+   ],
+   "registryDependencies": [
+    "https://hiringsai.com/r/utils.json"
+   ],
+   "files": [
+    {
+     "path": "registry/ui/magicui-word-rotate.tsx",
+     "type": "registry:ui"
+    }
+   ]
+  },
+  {
+   "name": "magicui-typing-animation",
+   "type": "registry:ui",
+   "title": "Typing Animation (Magic UI)",
+   "description": "Characters appearing in typed animation From Magic UI, MIT.",
+   "dependencies": [
+    "motion"
+   ],
+   "registryDependencies": [
+    "https://hiringsai.com/r/utils.json"
+   ],
+   "files": [
+    {
+     "path": "registry/ui/magicui-typing-animation.tsx",
+     "type": "registry:ui"
+    }
+   ],
+   "css": {
+    "@keyframes blink-cursor": {
+     "0%, 49%": {
+      "opacity": "1"
+     },
+     "50%, 100%": {
+      "opacity": "0"
+     }
+    }
+   },
+   "cssVars": {
+    "theme": {
+     "animate-blink-cursor": "blink-cursor 1.2s step-end infinite"
+    }
+   }
+  },
+  {
+   "name": "magicui-sparkles-text",
+   "type": "registry:ui",
+   "title": "Sparkles Text (Magic UI)",
+   "description": "A dynamic text that generates continuous sparkles with smooth transitions, perfect for highlighting text with animated stars. From Magic UI, MIT.",
+   "dependencies": [
+    "motion"
+   ],
+   "registryDependencies": [
+    "https://hiringsai.com/r/utils.json"
+   ],
+   "files": [
+    {
+     "path": "registry/ui/magicui-sparkles-text.tsx",
+     "type": "registry:ui"
+    }
+   ]
+  },
+  {
+   "name": "magicui-text-animate",
+   "type": "registry:ui",
+   "title": "Text Animate (Magic UI)",
+   "description": "A text animation component that animates text using a variety of different animations. From Magic UI, MIT.",
+   "dependencies": [
+    "motion"
+   ],
+   "registryDependencies": [
+    "https://hiringsai.com/r/utils.json"
+   ],
+   "files": [
+    {
+     "path": "registry/ui/magicui-text-animate.tsx",
+     "type": "registry:ui"
+    }
+   ]
+  },
+  {
+   "name": "magicui-shine-border",
+   "type": "registry:ui",
+   "title": "Shine Border (Magic UI)",
+   "description": "Shine border is an animated background border effect. From Magic UI, MIT.",
+   "dependencies": [],
+   "registryDependencies": [
+    "https://hiringsai.com/r/utils.json"
+   ],
+   "files": [
+    {
+     "path": "registry/ui/magicui-shine-border.tsx",
+     "type": "registry:ui"
+    }
+   ],
+   "css": {
+    "@keyframes shine": {
+     "0%": {
+      "background-position": "0% 0%"
+     },
+     "50%": {
+      "background-position": "100% 100%"
+     },
+     "to": {
+      "background-position": "0% 0%"
+     }
+    }
+   },
+   "cssVars": {
+    "theme": {
+     "animate-shine": "shine var(--duration) infinite linear"
+    }
+   }
+  },
+  {
+   "name": "magicui-pulsating-button",
+   "type": "registry:ui",
+   "title": "Pulsating Button (Magic UI)",
+   "description": "An animated pulsating button useful for capturing attention of users. From Magic UI, MIT.",
+   "dependencies": [],
+   "registryDependencies": [
+    "https://hiringsai.com/r/utils.json"
+   ],
+   "files": [
+    {
+     "path": "registry/ui/magicui-pulsating-button.tsx",
+     "type": "registry:ui"
+    }
+   ],
+   "css": {
+    "@keyframes pulse": {
+     "0%, 100%": {
+      "boxShadow": "0 0 0 0 var(--pulse-color, oklch(from var(--bg) l c h / 0.5))"
+     },
+     "50%": {
+      "boxShadow": "0 0 0 var(--distance) var(--pulse-color, oklch(from var(--bg) l c h / 0.5))"
+     }
+    },
+    "@keyframes pulse-ripple": {
+     "0%": {
+      "boxShadow": "0 0 0 0 oklch(from var(--pulse-color, var(--bg)) l c h / 1)"
+     },
+     "100%": {
+      "boxShadow": "0 0 0 var(--distance) oklch(from var(--pulse-color, var(--bg)) l c h / 0)"
+     }
+    }
+   },
+   "cssVars": {
+    "theme": {
+     "animate-pulse": "pulse var(--duration) ease-out infinite",
+     "animate-pulse-ripple": "pulse-ripple var(--duration) cubic-bezier(0.16, 1, 0.3, 1) infinite"
+    }
+   }
+  },
+  {
+   "name": "magicui-blur-fade",
+   "type": "registry:ui",
+   "title": "Blur Fade (Magic UI)",
+   "description": "Blur fade in and out animation. Used to smoothly fade in and out content. From Magic UI, MIT.",
+   "dependencies": [
+    "motion"
+   ],
+   "registryDependencies": [
+    "https://hiringsai.com/r/utils.json"
+   ],
+   "files": [
+    {
+     "path": "registry/ui/magicui-blur-fade.tsx",
+     "type": "registry:ui"
+    }
+   ]
+  },
+  {
+   "name": "magicui-rainbow-button",
+   "type": "registry:ui",
+   "title": "Rainbow Button (Magic UI)",
+   "description": "An animated button with a rainbow effect. From Magic UI, MIT.",
+   "dependencies": [],
+   "registryDependencies": [
+    "https://hiringsai.com/r/utils.json"
+   ],
+   "files": [
+    {
+     "path": "registry/ui/magicui-rainbow-button.tsx",
+     "type": "registry:ui"
+    }
+   ],
+   "css": {
+    "@keyframes rainbow": {
+     "0%": {
+      "background-position": "0%"
+     },
+     "100%": {
+      "background-position": "200%"
+     }
+    }
+   },
+   "cssVars": {
+    "theme": {
+     "animate-rainbow": "rainbow var(--speed, 2s) infinite linear"
+    },
+    "light": {
+     "color-1": "oklch(66.2% 0.225 25.9)",
+     "color-2": "oklch(60.4% 0.26 302)",
+     "color-3": "oklch(69.6% 0.165 251)",
+     "color-4": "oklch(80.2% 0.134 225)",
+     "color-5": "oklch(90.7% 0.231 133)"
+    },
+    "dark": {
+     "color-1": "oklch(66.2% 0.225 25.9)",
+     "color-2": "oklch(60.4% 0.26 302)",
+     "color-3": "oklch(69.6% 0.165 251)",
+     "color-4": "oklch(80.2% 0.134 225)",
+     "color-5": "oklch(90.7% 0.231 133)"
+    }
+   }
+  },
+  {
+   "name": "mp-animated-background",
+   "type": "registry:ui",
+   "title": "Animated Background (Motion Primitives)",
+   "description": "Motion Primitives component, MIT.",
+   "dependencies": [
+    "motion"
+   ],
+   "registryDependencies": [
+    "https://hiringsai.com/r/utils.json"
+   ],
+   "files": [
+    {
+     "path": "registry/ui/mp-animated-background.tsx",
+     "type": "registry:ui"
+    }
+   ]
+  },
+  {
+   "name": "mp-animated-group",
+   "type": "registry:ui",
+   "title": "Animated Group (Motion Primitives)",
+   "description": "Motion Primitives component, MIT.",
+   "dependencies": [
+    "motion"
+   ],
+   "registryDependencies": [
+    "https://hiringsai.com/r/utils.json"
+   ],
+   "files": [
+    {
+     "path": "registry/ui/mp-animated-group.tsx",
+     "type": "registry:ui"
+    }
+   ]
+  },
+  {
+   "name": "mp-animated-number",
+   "type": "registry:ui",
+   "title": "Animated Number (Motion Primitives)",
+   "description": "Motion Primitives component, MIT.",
+   "dependencies": [
+    "motion"
+   ],
+   "registryDependencies": [
+    "https://hiringsai.com/r/utils.json"
+   ],
+   "files": [
+    {
+     "path": "registry/ui/mp-animated-number.tsx",
+     "type": "registry:ui"
+    }
+   ]
+  },
+  {
+   "name": "mp-border-trail",
+   "type": "registry:ui",
+   "title": "Border Trail (Motion Primitives)",
+   "description": "Motion Primitives component, MIT.",
+   "dependencies": [
+    "motion"
+   ],
+   "registryDependencies": [
+    "https://hiringsai.com/r/utils.json"
+   ],
+   "files": [
+    {
+     "path": "registry/ui/mp-border-trail.tsx",
+     "type": "registry:ui"
+    }
+   ]
+  },
+  {
+   "name": "mp-carousel",
+   "type": "registry:ui",
+   "title": "Carousel (Motion Primitives)",
+   "description": "Motion Primitives component, MIT.",
+   "dependencies": [
+    "lucide-react",
+    "motion"
+   ],
+   "registryDependencies": [
+    "https://hiringsai.com/r/utils.json"
+   ],
+   "files": [
+    {
+     "path": "registry/ui/mp-carousel.tsx",
+     "type": "registry:ui"
+    }
+   ]
+  },
+  {
+   "name": "mp-cursor",
+   "type": "registry:ui",
+   "title": "Cursor (Motion Primitives)",
+   "description": "Motion Primitives component, MIT.",
+   "dependencies": [
+    "motion"
+   ],
+   "registryDependencies": [
+    "https://hiringsai.com/r/utils.json"
+   ],
+   "files": [
+    {
+     "path": "registry/ui/mp-cursor.tsx",
+     "type": "registry:ui"
+    }
+   ]
+  },
+  {
+   "name": "mp-image-comparison",
+   "type": "registry:ui",
+   "title": "Image Comparison (Motion Primitives)",
+   "description": "Motion Primitives component, MIT.",
+   "dependencies": [
+    "motion"
+   ],
+   "registryDependencies": [
+    "https://hiringsai.com/r/utils.json"
+   ],
+   "files": [
+    {
+     "path": "registry/ui/mp-image-comparison.tsx",
+     "type": "registry:ui"
+    }
+   ]
+  },
+  {
+   "name": "mp-in-view",
+   "type": "registry:ui",
+   "title": "In View (Motion Primitives)",
+   "description": "Motion Primitives component, MIT.",
+   "dependencies": [
+    "motion"
+   ],
+   "registryDependencies": [
+    "https://hiringsai.com/r/utils.json"
+   ],
+   "files": [
+    {
+     "path": "registry/ui/mp-in-view.tsx",
+     "type": "registry:ui"
+    }
+   ]
+  },
+  {
+   "name": "mp-infinite-slider",
+   "type": "registry:ui",
+   "title": "Infinite Slider (Motion Primitives)",
+   "description": "Motion Primitives component, MIT.",
+   "dependencies": [
+    "motion",
+    "react-use-measure"
+   ],
+   "registryDependencies": [
+    "https://hiringsai.com/r/utils.json"
+   ],
+   "files": [
+    {
+     "path": "registry/ui/mp-infinite-slider.tsx",
+     "type": "registry:ui"
+    }
+   ]
+  },
+  {
+   "name": "mp-magnetic",
+   "type": "registry:ui",
+   "title": "Magnetic (Motion Primitives)",
+   "description": "Motion Primitives component, MIT.",
+   "dependencies": [
+    "motion"
+   ],
+   "registryDependencies": [
+    "https://hiringsai.com/r/utils.json"
+   ],
+   "files": [
+    {
+     "path": "registry/ui/mp-magnetic.tsx",
+     "type": "registry:ui"
+    }
+   ]
+  },
+  {
+   "name": "mp-progressive-blur",
+   "type": "registry:ui",
+   "title": "Progressive Blur (Motion Primitives)",
+   "description": "Motion Primitives component, MIT.",
+   "dependencies": [
+    "motion"
+   ],
+   "registryDependencies": [
+    "https://hiringsai.com/r/utils.json"
+   ],
+   "files": [
+    {
+     "path": "registry/ui/mp-progressive-blur.tsx",
+     "type": "registry:ui"
+    }
+   ]
+  },
+  {
+   "name": "mp-sliding-number",
+   "type": "registry:ui",
+   "title": "Sliding Number (Motion Primitives)",
+   "description": "Motion Primitives component, MIT.",
+   "dependencies": [
+    "motion",
+    "react-use-measure"
+   ],
+   "registryDependencies": [
+    "https://hiringsai.com/r/utils.json"
+   ],
+   "files": [
+    {
+     "path": "registry/ui/mp-sliding-number.tsx",
+     "type": "registry:ui"
+    }
+   ]
+  },
+  {
+   "name": "mp-spotlight",
+   "type": "registry:ui",
+   "title": "Spotlight (Motion Primitives)",
+   "description": "Motion Primitives component, MIT.",
+   "dependencies": [
+    "motion"
+   ],
+   "registryDependencies": [
+    "https://hiringsai.com/r/utils.json"
+   ],
+   "files": [
+    {
+     "path": "registry/ui/mp-spotlight.tsx",
+     "type": "registry:ui"
+    }
+   ]
+  },
+  {
+   "name": "mp-text-effect",
+   "type": "registry:ui",
+   "title": "Text Effect (Motion Primitives)",
+   "description": "Motion Primitives component, MIT.",
+   "dependencies": [
+    "motion"
+   ],
+   "registryDependencies": [
+    "https://hiringsai.com/r/utils.json"
+   ],
+   "files": [
+    {
+     "path": "registry/ui/mp-text-effect.tsx",
+     "type": "registry:ui"
+    }
+   ]
+  },
+  {
+   "name": "mp-text-loop",
+   "type": "registry:ui",
+   "title": "Text Loop (Motion Primitives)",
+   "description": "Motion Primitives component, MIT.",
+   "dependencies": [
+    "motion"
+   ],
+   "registryDependencies": [
+    "https://hiringsai.com/r/utils.json"
+   ],
+   "files": [
+    {
+     "path": "registry/ui/mp-text-loop.tsx",
+     "type": "registry:ui"
+    }
+   ]
+  },
+  {
+   "name": "mp-text-morph",
+   "type": "registry:ui",
+   "title": "Text Morph (Motion Primitives)",
+   "description": "Motion Primitives component, MIT.",
+   "dependencies": [
+    "motion"
+   ],
+   "registryDependencies": [
+    "https://hiringsai.com/r/utils.json"
+   ],
+   "files": [
+    {
+     "path": "registry/ui/mp-text-morph.tsx",
+     "type": "registry:ui"
+    }
+   ]
+  },
+  {
+   "name": "mp-text-roll",
+   "type": "registry:ui",
+   "title": "Text Roll (Motion Primitives)",
+   "description": "Motion Primitives component, MIT.",
+   "dependencies": [
+    "motion"
+   ],
+   "registryDependencies": [
+    "https://hiringsai.com/r/utils.json"
+   ],
+   "files": [
+    {
+     "path": "registry/ui/mp-text-roll.tsx",
+     "type": "registry:ui"
+    }
+   ]
+  },
+  {
+   "name": "mp-text-scramble",
+   "type": "registry:ui",
+   "title": "Text Scramble (Motion Primitives)",
+   "description": "Motion Primitives component, MIT.",
+   "dependencies": [
+    "motion"
+   ],
+   "registryDependencies": [
+    "https://hiringsai.com/r/utils.json"
+   ],
+   "files": [
+    {
+     "path": "registry/ui/mp-text-scramble.tsx",
+     "type": "registry:ui"
+    }
+   ]
+  },
+  {
+   "name": "mp-text-shimmer-wave",
+   "type": "registry:ui",
+   "title": "Text Shimmer Wave (Motion Primitives)",
+   "description": "Motion Primitives component, MIT.",
+   "dependencies": [
+    "motion"
+   ],
+   "registryDependencies": [
+    "https://hiringsai.com/r/utils.json"
+   ],
+   "files": [
+    {
+     "path": "registry/ui/mp-text-shimmer-wave.tsx",
+     "type": "registry:ui"
+    }
+   ]
+  },
+  {
+   "name": "mp-text-shimmer",
+   "type": "registry:ui",
+   "title": "Text Shimmer (Motion Primitives)",
+   "description": "Motion Primitives component, MIT.",
+   "dependencies": [
+    "motion"
+   ],
+   "registryDependencies": [
+    "https://hiringsai.com/r/utils.json"
+   ],
+   "files": [
+    {
+     "path": "registry/ui/mp-text-shimmer.tsx",
+     "type": "registry:ui"
+    }
+   ]
+  },
+  {
+   "name": "mp-tilt",
+   "type": "registry:ui",
+   "title": "Tilt (Motion Primitives)",
+   "description": "Motion Primitives component, MIT.",
+   "dependencies": [
+    "motion"
+   ],
+   "registryDependencies": [
+    "https://hiringsai.com/r/utils.json"
+   ],
+   "files": [
+    {
+     "path": "registry/ui/mp-tilt.tsx",
+     "type": "registry:ui"
+    }
+   ]
+  },
+  {
+   "name": "mp-transition-panel",
+   "type": "registry:ui",
+   "title": "Transition Panel (Motion Primitives)",
+   "description": "Motion Primitives component, MIT.",
+   "dependencies": [
+    "motion"
+   ],
+   "registryDependencies": [
+    "https://hiringsai.com/r/utils.json"
+   ],
+   "files": [
+    {
+     "path": "registry/ui/mp-transition-panel.tsx",
+     "type": "registry:ui"
+    }
+   ]
   }
  ]
 }
