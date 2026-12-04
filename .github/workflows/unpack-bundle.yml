@@ -1,0 +1,22 @@
+name: unpack-registry-bundle
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack and commit
+        run: |
+          f=$(ls *styling-registry.tgz 2>/dev/null | head -1)
+          if [ -z "$f" ]; then echo "no bundle"; exit 0; fi
+          tar xzf "$f"
+          rm -f ./*styling-registry.tgz
+          git config user.name "hiringsai"
+          git config user.email "support@hiringsai.com"
+          git add -A
+          git commit -m "Unpack Styling registry source and built files" || exit 0
+          git push
