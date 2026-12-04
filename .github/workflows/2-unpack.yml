@@ -1,0 +1,20 @@
+name: unpack-registry
+on:
+  push:
+    paths: ['styling-registry.tgz']
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack and commit
+        run: |
+          tar xzf styling-registry.tgz
+          rm styling-registry.tgz
+          git config user.name "hiringsai"
+          git config user.email "support@hiringsai.com"
+          git add -A
+          git commit -m "Unpack Styling registry source and built files" || exit 0
+          git push
